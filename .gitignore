@@ -1,0 +1,5 @@
+﻿# ignore
+Models/
+Data/Sign-Language-Digits-Dataset-master/
+Data/dataset.zip
+.ipynb_checkpoints/
